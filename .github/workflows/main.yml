@@ -29,4 +29,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: Wasgram-APK
-          path: TMessagesProj_App/build/outputs/apk/afat/debug/app.apk
+          path: TMessagesProj_App/build/outputs/apk/afat/debug/
