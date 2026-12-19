@@ -690,7 +690,7 @@ public class ConnectionsManager extends BaseController {
     }
 
     public boolean isTestBackend() {
-        return native_isTestBackend(currentAccount) != 0;
+        return false;
     }
 
     public void resumeNetworkMaybe() {
